@@ -142,6 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 :pencil2: *Write here your text and draw the diagram*
 Keyword lists consisting on skills and technologies can be set by user. Priorities for skills can be set also per skill. Users can add a skill to general skill ledger or use an existing one in their own list. CV:s of emloyers in market can be added in terms of skills and technologies he/she has been using. Study programs in need can be  generated through mismatches in employee/jobseeker skills and job advertisements. Job adverts in terms of skills and technologies required can be set. Users can add job adverts or CV:s to their lists. Users can make notes on any job advert or CV they have on their lists. 
 
+![concept modelling](https://github.com/veponen/molxperiment/wiki/uploads/pwp_concepts.JPG)
 
 ## API uses
 ---
