@@ -91,8 +91,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
-
+:pencil2: *Write here your description*   
+The mol-experience project is aiming to make possible most accurate automatic employee-employer matching. Users of api may create a recruiting related system on top of the api. It will be easy to set up silent searches for certain positions. Users of api can also prepare training programs by finding out automatically what kind of skills seem to be in demand, combinations of skills in demand can be searched. These training programs can be targeted to those in need, in terms of emloyers and emloyees. For jobseekers this makes it possible to informed skill building and job seeking will be more relaxed: only real matches are found. Anonymity is encouraged both ways, so there is no pressure at first.
 ## Main concepts and relations
 ---
 <details>
@@ -140,7 +140,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-
+Keyword lists consisting on skills and technologies can be set by user. Priorities for skills can be set also per skill. Users can add a skill to general skill ledger or use an existing one in their own list. CV:s of emloyers in market can be added in terms of skills and technologies he/she has been using. Study programs in need can be  generated through mismatches in employee/jobseeker skills and job advertisements. Job adverts in terms of skills and technologies required can be set. Users can add job adverts or CV:s to their lists. Users can make notes on any job advert or CV they have on their lists. 
 
 
 ## API uses
@@ -180,8 +180,12 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*      
+Job seeker clients can set up searches for different CV:s, job adverts can be saved for further use. Searches can be done interactively. Job adverts can be browsed and keywords added manually from the adverts to job seeker CV when he/she finds out a synonym of the skill he already posesses. 
 
+Job advertiser can can do the same as job seeker by browsing CV:s and other job adverts. Browsing is done through searching with some keywords first and checking the list of job adverts or 
+
+Educators can set up study programs related to mismatch of talents in need and talents offered. 
 
 
 ## Related work
@@ -223,8 +227,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*   
+There are several services aiming for the same service. MOL services of goverment, for job seeker there is a web-api and for employers there is also a web-api. so as such there is no API for machines. 
 
+Other service provider for example is EURES job portal, but it also does not provide machine to machine api. 
+
+ESCO service has skill-classification data available and id does provide machine to machine API.
 
 
 ## Resources allocation
