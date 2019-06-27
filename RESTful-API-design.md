@@ -122,6 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*
+![concept modelling](https://github.com/veponen/molxperiment/wiki/uploads/PWP_state_2.JPG)
 
 
 
