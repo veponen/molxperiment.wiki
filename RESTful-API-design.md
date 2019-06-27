@@ -115,11 +115,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
 
+|  Resource | 	URI   | DESCRIPTION  | 
+|---|---|---|---|---|---|
+|RegisterUsers    |/api/{user}   | User who uses the system, data filtered hy item  | 
+|MyCvs   |/api/{user}/cvlist   | List of CV:s user has composed to apply jobs |  
+|CVItem    |/api/{user}/cvlist/{cv}   | a CV of a user, having keywords assigned to it  | 
+|MatchingJobs    |/api/{user}/cvlist/{cv}/matchingjobs   | Jobs that mactch the CV user has selected for detailed handling| 
+|AppliedJobs    |/api/{user}/cvlist/{cv}/appliedjobs   | Jobs that have been applied with the CV user has selected |  
+|KeyWordCollection    |/api/{user}/cvlist/{cv}/allkeywords   | the collection of all keywords available to user, possibly filtered with technical area  |  
+|KeywordItem     |/api/{user}/cvlist/{cv}/allkeywords/{keyword}   | A sigle meaningful keyword used in CV:s and job adverts | 
 
 :pencil2: *Draw here your state machine diagram*
 ![concept modelling](https://github.com/veponen/molxperiment/wiki/uploads/PWP_state_2.JPG)
@@ -162,13 +167,16 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+
+|  Resource | 	URI   | **GET**  | **POST**  | **PUT**   | **DELETE**  | 
+|---|---|---|---|---|---|
+|RegisterUsers    |/api/{user}   | X  | X  |   | | 
+|MyCvs   |/api/{user}/cvlist   | X  |   |   |
+|CVItem    |/api/{user}/cvlist/{cv}   | X  | X  | X  | X| 
+|MatchingJobs    |/api/{user}/cvlist/{cv}/matchingjobs   | X  |   |   | | 
+|AppliedJobs    |/api/{user}/cvlist/{cv}/appliedjobs   | X  | X  |   | X | 
+|KeyWordCollection    |/api/{user}/cvlist/{cv}/allkeywords   | X  |   |   | X | 
+|KeywordItem     |/api/{user}/cvlist/{cv}/allkeywords/{keyword}   | X  | X  | X  | X | 
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
