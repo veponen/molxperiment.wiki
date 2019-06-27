@@ -250,8 +250,8 @@ You can get a maximum of 13.5 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>    
+[Link to API early draft](https://github.com/veponen/molxperiment/wiki/molxprerienceApi)
 
 
 ## REST conformance
