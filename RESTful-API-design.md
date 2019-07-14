@@ -126,8 +126,9 @@ You can get a maximum of 2.5 points after completing this section.
 |KeywordItem     |/api/{user}/cvlist/{cv}/allkeywords/{keyword}   | A sigle meaningful keyword used in CV:s and job adverts |     
 
 :pencil2: *Draw here your state machine diagram*
-![concept modelling](https://github.com/veponen/molxperiment/wiki/uploads/PWP_state_2.JPG)
+![concept modelling](https://github.com/veponen/molxperiment/wiki/uploads/PWP_state_3.JPG)
 
+From above diagram only the green coloured resources will be implemented. Rest is for future development.
 
 
 
